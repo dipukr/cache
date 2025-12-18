@@ -4,6 +4,7 @@ public class Packet implements Serializable {
 	public String cmd;
 	public String key;
 	public String val;
+	public Map<String, String> data;
 
 	public Packet(String cmd, String key) {
 		this(cmd, key, null);
@@ -17,7 +18,7 @@ public class Packet implements Serializable {
 
 	@Override
 	public String toString() {
-		return String.format("Packet{cmd=%s, key=%s, val=%s}",
-			cmd, key, val);
+		return String.format("Packet{cmd=%s, key=%s, val=%s, data=%s}",
+			cmd, key, val, data);
 	}
 }
